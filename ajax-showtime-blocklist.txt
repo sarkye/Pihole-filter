@@ -1,0 +1,74 @@
+# Ajax Showtime (com.ajaxshowtime.showtime) - Pi-hole blocklist
+# Gebaseerd op App-privacyrapport van 2026-12-06
+# NIET geblokkeerd (nodig voor de app): newsifier.nl, testifier.nl, multimirror.io,
+#   googlevideo.com, img.youtube.com, googleusercontent.com, gstatic.com,
+#   fonts.googleapis.com, iid.googleapis.com, apple.com
+
+# --- Google Ad Manager / AdMob / IMA (video-ads) ---
+adx.g.doubleclick.net
+g.doubleclick.net
+googleads.g.doubleclick.net
+pubads.g.doubleclick.net
+pagead2.googlesyndication.com
+tpc.googlesyndication.com
+pagead2.googleadservices.com
+www.googleadservices.com
+imasdk.googleapis.com
+
+# --- Refinery89 (advertentieplatform van de app) ---
+sdk-config.refinery89.com
+sdk-api.refinery89.com
+
+# --- TikTok Pangle ---
+api16-access-ttp.tiktokpangle.us
+api16-access-ttp.tiktokpangle-b.us
+lf-static.tiktokpangle-cdn-us.com
+
+# --- Smadex ---
+br-trk.smadex.com
+bw-trk.smadex.com
+va-trk.smadex.com
+pixel-ed.smadex.com
+statics.smadex.com
+static-content-1.smadex.com
+creatives.smadex.com
+
+# --- Unity Ads ---
+unityads.unity3d.com
+configv2.unityads.unity3d.com
+publisher-config.unityads.unity3d.com
+
+# --- Criteo ---
+static.criteo.net
+ads.eu.criteo.com
+imageproxy.eu.criteo.net
+client-side-metrics.nl3.eu.criteo.net
+
+# --- MediaGo ---
+trace-eu.mediago.io
+gtrace.mediago.io
+images.mediago.io
+
+# --- InMobi ---
+ssp.inmobi.com
+et-eus.w.inmobi.com
+
+# --- Overige advertentienetwerken ---
+ads.vungle.com
+impression-europe.liftoff.io
+ads.pubmatic.com
+ib.adnxs.com
+track.adform.net
+vast.doubleverify.com
+
+# --- Opt Out Advertising (NL) ---
+proxy.optoutadvertising.com
+cdn.optoutadvertising.com
+um.optinadserving.com
+events.optinadserving.com
+
+# --- Tracking / attributie / analytics ---
+view.adjust.com
+region1.app-analytics-services.com
+firebaselogging-pa.googleapis.com
+csi.gstatic.com

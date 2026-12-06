@@ -56,6 +56,7 @@ et-eus.w.inmobi.com
 # --- Overige advertentienetwerken ---
 ads.vungle.com
 impression-europe.liftoff.io
+cdn.liftoff-creatives.io
 ads.pubmatic.com
 ib.adnxs.com
 track.adform.net
